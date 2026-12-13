@@ -60,7 +60,7 @@
     var picks = ["g12", "g08", "g01", "g05", "g14"].map(function (id) { return D.guides.filter(function (g) { return g.id === id; })[0]; });
     var html = "";
     html += '<section class="hero" aria-labelledby="h-hero"><div class="wrap"><div>';
-    html += '<p class="hero-greet"><img src="assets/rep.png" alt="" width="28" height="28">대표법무사 최유진이 직접 상담합니다</p>';
+    html += '<p class="hero-greet"><img src="rep.png" alt="" width="28" height="28">대표법무사 최유진이 직접 상담합니다</p>';
     html += '<h1 id="h-hero" class="sr">법무사사무소 더봄</h1>';
     html += '<p class="lede lede-lead">집을 사거나 회사 임원이 바뀌었을 때, 보증금을 돌려받지 못했거나 소장을 받았을 때. 궁금한 말을 그대로 검색해 보시고, 답이 없으면 전화 한 통이면 됩니다.</p>';
     html += searchForm("q-home");
@@ -82,7 +82,7 @@
   }
   function officeBlock() {
     var o = D.office;
-    return '<section class="office" aria-labelledby="h-office"><div class="wrap"><div class="photo"><img src="assets/rep.png" alt="대표법무사 최유진" width="460" height="606" loading="lazy"></div>' +
+    return '<section class="office" aria-labelledby="h-office"><div class="wrap"><div class="photo"><img src="rep.png" alt="대표법무사 최유진" width="460" height="606" loading="lazy"></div>' +
       '<div><h2 id="h-office">찾아오시는 길이 어렵지 않게,<br>설명은 끝까지 쉽게.</h2><p class="who">대표법무사 최유진</p><p class="msg">서류 한 장에도 기한과 순서가 있습니다. 처음 오신 분도 지금 무엇을 해야 하는지 알고 돌아가실 수 있도록 설명드리겠습니다.</p><div class="acts"><a class="btn btn-yellow" href="tel:' + o.tel + '">전화 상담</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="' + esc(o.mapUrl) + '" target="_blank" rel="noopener">네이버 지도</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="#/about">오시는 길</a></div></div>' +
       '<div><a class="big-tel" href="tel:' + o.tel + '">' + o.tel + '</a><dl><dt>상담 시간</dt><dd>' + esc(o.hours) + '</dd><dt>팩스</dt><dd>' + o.fax + '</dd><dt>이메일</dt><dd><a href="mailto:' + o.email + '">' + o.email + '</a></dd><dt>주소</dt><dd>' + esc(o.addr1) + "<br>" + esc(o.addr2) + "</dd></dl></div></div></section>";
   }
@@ -204,8 +204,8 @@
     html += '<div class="wrap about-grid"><div><table class="info-tbl"><caption class="sr">사무소 정보</caption><tbody>';
     html += "<tr><th scope=\"row\">사무소</th><td>" + esc(o.name) + "</td></tr><tr><th scope=\"row\">대표</th><td>대표법무사 " + esc(o.rep) + "</td></tr>";
     html += '<tr><th scope="row">주소</th><td>' + esc(o.addr1) + "<br>" + esc(o.addr2) + '</td></tr><tr><th scope="row">전화</th><td><a href="tel:' + o.tel + '">' + o.tel + '</a></td></tr><tr><th scope="row">팩스</th><td>' + o.fax + '</td></tr><tr><th scope="row">이메일</th><td><a href="mailto:' + o.email + '">' + o.email + '</a></td></tr><tr><th scope="row">상담 시간</th><td>' + esc(o.hours) + "</td></tr></tbody></table>";
-    html += '<div class="rep-row"><img src="assets/rep.png" alt="대표법무사 최유진" width="460" height="606"><div><h2>대표법무사 최유진</h2><p>주요 업무</p><ul class="duties">' + ["소장·준비서면·답변서", "내용증명·지급명령", "가압류·가처분", "경매·공탁", "부동산등기", "상속·증여", "상속포기·한정승인", "유언대용신탁", "법인등기", "성년후견", "회생·파산", "형사소송"].map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></div></div></div>";
-    html += '<div><a class="map-card" href="' + esc(o.mapUrl) + '" target="_blank" rel="noopener"><span class="map-pin" aria-hidden="true"><img src="assets/logo-mark.png" alt="" width="56" height="51"></span><span class="map-name">법무사사무소 더봄</span><span class="map-addr">' + esc(o.addr1) + '<br>' + esc(o.addr2) + '</span><span class="btn btn-teal">네이버 지도에서 보기·길찾기<span class="sr"> (새 창)</span></span></a>';
+    html += '<div class="rep-row"><img src="rep.png" alt="대표법무사 최유진" width="460" height="606"><div><h2>대표법무사 최유진</h2><p>주요 업무</p><ul class="duties">' + ["소장·준비서면·답변서", "내용증명·지급명령", "가압류·가처분", "경매·공탁", "부동산등기", "상속·증여", "상속포기·한정승인", "유언대용신탁", "법인등기", "성년후견", "회생·파산", "형사소송"].map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></div></div></div>";
+    html += '<div><a class="map-card" href="' + esc(o.mapUrl) + '" target="_blank" rel="noopener"><span class="map-pin" aria-hidden="true"><img src="logo-mark.png" alt="" width="56" height="51"></span><span class="map-name">법무사사무소 더봄</span><span class="map-addr">' + esc(o.addr1) + '<br>' + esc(o.addr2) + '</span><span class="btn btn-teal">네이버 지도에서 보기·길찾기<span class="sr"> (새 창)</span></span></a>';
     html += '<h2 class="block-h" style="margin-top:2rem">찾아오시는 방법</h2><ul class="ticks"><li>신분당선 광교중앙역 2번 출구에서 광교유니코어 방향</li><li>알파동 2층 108호</li></ul><h2 class="block-h" style="margin-top:2rem">주차 후 올라오시는 방법</h2><ol class="steps">' + o.parking.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ol></div></div>';
     return html;
   }
