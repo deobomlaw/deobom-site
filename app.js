@@ -84,7 +84,7 @@
   function officeBlock() {
     var o = D.office;
     return '<section class="office" aria-labelledby="h-office"><div class="wrap"><div class="photo"><img src="rep.png" alt="대표법무사 최유진" width="460" height="606" loading="lazy"></div>' +
-      '<div><h2 id="h-office">찾아오시는 길이 어렵지 않게,<br>설명은 끝까지 쉽게.</h2><p class="who">대표법무사 최유진</p><p class="msg">서류 한 장에도 기한과 순서가 있습니다. 처음 오신 분도 지금 무엇을 해야 하는지 알고 돌아가실 수 있도록 설명드리겠습니다.</p><div class="acts"><a class="btn btn-yellow" href="tel:' + o.tel + '">전화 상담</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="' + esc(o.mapUrl) + '" target="_blank" rel="noopener">네이버 지도</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="#/about">오시는 길</a></div></div>' +
+      '<div><h2 id="h-office">찾아오시는 길이 어렵지 않고,<br>따뜻한 손길이 되도록.</h2><p class="who">대표법무사 최유진</p><p class="msg">서류 한 장에도 기한과 순서가 있습니다. 처음 오신 분도 지금 무엇을 해야 하는지 알고 돌아가실 수 있도록 설명드리겠습니다.</p><div class="acts"><a class="btn btn-yellow" href="tel:' + o.tel + '">전화 상담</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="' + esc(o.mapUrl) + '" target="_blank" rel="noopener">네이버 지도</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:#fff" href="#/about">오시는 길</a></div></div>' +
       '<div><a class="big-tel" href="tel:' + o.tel + '">' + o.tel + '</a><dl><dt>상담 시간</dt><dd>' + esc(o.hours) + '</dd><dt>팩스</dt><dd>' + o.fax + '</dd><dt>이메일</dt><dd><a href="mailto:' + o.email + '">' + o.email + '</a></dd><dt>주소</dt><dd>' + esc(o.addr1) + "<br>" + esc(o.addr2) + "</dd></dl></div></div></section>";
   }
 
