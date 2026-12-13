@@ -1,4 +1,5 @@
-(function () 2026-12-13 업데이트
+// 2026-12-13 업데이트
+(function () {
   "use strict";
   var D = window.DEOBOM;
   var main = document.getElementById("main");
