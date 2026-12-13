@@ -63,7 +63,7 @@
     html += '<section class="hero" aria-labelledby="h-hero"><div class="wrap"><div>';
     html += '<p class="hero-greet"><img src="rep.png" alt="" width="28" height="28">최유진 법무사가 직접 상담합니다</p>';
     html += '<h1 id="h-hero" class="sr">법무사사무소 더봄</h1>';
-    html += '<p class="lede lede-lead">집을 사거나 회사 임원이 바뀌었을 때, 보증금을 돌려받지 못했거나 소장을 받았을 때. 궁금한 말을 그대로 검색해 보시고, 답이 없으면 전화 한 통이면 됩니다.</p>';
+    html += '<p class="lede lede-lead">집을 사거나 회사 임원이 바뀌었을 때, 보증금을 돌려받지 못했거나 소장을 받았을 때. 궁금한 말을 그대로 검색해 보세요</p>';
     html += searchForm("q-home");
     html += '<p class="suggest"><span>많이 찾는 말</span><a href="#/search?q=보증금">보증금</a><a href="#/search?q=상속">상속</a><a href="#/search?q=소장">소장 받았을 때</a><a href="#/search?q=임원">임원 변경</a><a href="#/search?q=공탁">공탁</a></p>';
     html += '<div class="hero-contact"><a class="btn btn-teal" href="tel:031-216-3379">' + ICON.tel + "031-216-3379 전화하기</a><a class=\"btn btn-line\" href=\"#/consult\">글로 상담 신청</a></div>";
