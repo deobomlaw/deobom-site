@@ -60,7 +60,7 @@
     var picks = ["g12", "g08", "g01", "g05", "g14"].map(function (id) { return D.guides.filter(function (g) { return g.id === id; })[0]; });
     var html = "";
     html += '<section class="hero" aria-labelledby="h-hero"><div class="wrap"><div>';
-    html += '<p class="hero-greet"><img src="rep.png" alt="" width="28" height="28">대표법무사 최유진이 직접 상담합니다</p>';
+    html += '<p class="hero-greet"><img src="rep.png" alt="" width="28" height="28">최유진 법무사가 직접 상담합니다</p>';
     html += '<h1 id="h-hero" class="sr">법무사사무소 더봄</h1>';
     html += '<p class="lede lede-lead">집을 사거나 회사 임원이 바뀌었을 때, 보증금을 돌려받지 못했거나 소장을 받았을 때. 궁금한 말을 그대로 검색해 보시고, 답이 없으면 전화 한 통이면 됩니다.</p>';
     html += searchForm("q-home");
@@ -75,7 +75,7 @@
     html += '<section class="sec blog-band" aria-labelledby="h-blog"><div class="wrap"><div><h2 id="h-blog">최신 판례는 블로그에서 전해 드립니다</h2><p>업무와 관련된 새 판결을 분야별로 쉽게 풀어 블로그에 올리고 있습니다.</p></div>' + blogLink("블로그에서 최신 판례 보기") + '</div></section>';
 
     html += '<section class="sec" aria-labelledby="h-guide"><div class="wrap cols"><div><div class="sec-head"><div><h2 id="h-guide">많이 헷갈려하시는 것들</h2><p>상담에서 자주 받는 질문을 먼저 정리했습니다.</p></div><a class="more" href="#/guide">안내 전체 보기</a></div><ul class="qa">' + picks.map(function (g) { return qaItem(g, true); }).join("") + "</ul></div>";
-    html += '<aside class="consult-panel" aria-labelledby="h-consult"><h2 id="h-consult">글로 상담 신청하기</h2><p>전화가 어려우시면 상황을 적어 보내 주세요. 사무소로 바로 전달되고, 확인 후 남겨 주신 연락처로 연락드립니다.</p><ol class="steps"><li>분야와 상황을 적습니다</li><li>이름과 연락처를 남깁니다</li><li>대표법무사가 확인 후 연락드립니다</li></ol><a class="btn btn-teal" href="#/consult">상담 신청서 쓰기</a><p class="small">급한 일이라면 <a href="tel:031-216-3379">031-216-3379</a>로 전화 주세요.</p></aside></div></section>';
+    html += '<aside class="consult-panel" aria-labelledby="h-consult"><h2 id="h-consult">글로 상담 신청하기</h2><p>전화가 어려우시면 상황을 적어 보내 주세요. 사무소로 바로 전달되고, 확인 후 남겨 주신 연락처로 연락드립니다.</p><ol class="steps"><li>분야와 상황을 적습니다</li><li>이름과 연락처를 남깁니다</li><li>법무사가 확인 후 연락드립니다</li></ol><a class="btn btn-teal" href="#/consult">상담 신청서 쓰기</a><p class="small">급한 일이라면 <a href="tel:031-216-3379">031-216-3379</a>로 전화 주세요.</p></aside></div></section>';
 
     html += officeBlock();
     return html;
